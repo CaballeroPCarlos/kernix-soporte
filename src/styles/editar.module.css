@@ -1,0 +1,93 @@
+.campo {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #d1d5db;
+    border-radius: 6px;
+    font: inherit;
+    box-sizing: border-box;
+    background-color: #fff;
+    color: #111827;
+}
+
+.etiqueta {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: 600;
+}
+
+.grupo {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+}
+
+.seccion {
+    border: 1px solid #e5e7eb;
+    border-radius: 10px;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+.cuadrilla {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 16px;
+}
+
+.mainError {
+    padding: 32px;
+}
+
+.mainEdicion {
+    max-width: 1100px;
+}
+
+.mensajeExito {
+    padding: 12px 16px;
+    margin-bottom: 16px;
+    border: 1px solid #86efac;
+    border-radius: 8px;
+}
+
+.tituloSeccion {
+    margin-top: 0;
+}
+
+.textoInformativo {
+    color: #6b7280;
+}
+
+.grupoCompleto {
+    grid-column: 1 / -1;
+}
+
+.textareaDescripcion {
+    min-height: 90px;
+    resize: vertical;
+}
+
+.textareaGrande {
+    min-height: 100px;
+    resize: vertical;
+}
+
+.textareaMotivo {
+    min-height: 80px;
+    resize: vertical;
+}
+
+.acciones {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 32px;
+}
+
+.cancelarLink {
+    display: inline-flex;
+    align-items: center;
+}
+
+.errorFinal {
+    margin-bottom: 16px;
+}

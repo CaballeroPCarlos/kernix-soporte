@@ -1,0 +1,144 @@
+.page {
+  display: flex;
+  flex-direction: column;
+  min-width: 400px
+}
+
+.main {
+  padding: 40px 120px;
+  width: 100%
+}
+
+@media screen and (max-width: 600px),
+screen and (max-height: 600px) {
+  .main {
+    padding: 40px 40px
+  }
+}
+
+/* Encabezado */
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5rem
+}
+
+.subtitle {
+  color: #6c757d;
+  font-size: 0.9rem
+}
+
+/* Links */
+
+.list {
+  border: 1px solid #dee2e6;
+  border-radius: 0.375rem;
+  overflow: hidden
+}
+
+.listTitle {
+  background-color: #0d6efd;
+  color: white;
+  padding: 0.6rem 1rem;
+  font-weight: 600
+}
+
+.list a {
+  display: block;
+  padding: 0.75rem 1rem;
+  border-bottom: 1px solid #dee2e6;
+  cursor: pointer;
+  transition: background-color 0.15s ease-in-out
+}
+
+.list a:last-child {
+  border-bottom: none
+}
+
+.list a:hover {
+  background-color: #e9ecef;
+  transition: background-color 0.3s ease
+}
+
+.list a:active {
+  background-color: #0d6efd;
+  border-color: #0d6efd;
+  transition: border-color 0.3s ease
+}
+
+
+/* Inicio de sesión */
+
+.loginPage {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 24px;
+  background: #f8f9fa;
+}
+
+.loginCard {
+  width: 100%;
+  max-width: 440px;
+  padding: 2rem;
+  background: white;
+  border: 1px solid #dee2e6;
+  border-radius: 0.5rem;
+  box-shadow: 0 0.25rem 0.75rem rgba(0, 0, 0, 0.05);
+}
+
+.loginHeader {
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+.loginHeader h1 {
+  color: #0d6efd;
+  font-size: 2rem;
+}
+
+.loginHeader p {
+  color: #6c757d;
+}
+
+.loginCard h2 {
+  margin-bottom: 0.5rem;
+}
+
+.loginForm {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  margin-top: 1.5rem;
+}
+
+.loginForm label {
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+.loginForm button {
+  margin-top: 0.75rem;
+}
+
+.loginForm button:disabled {
+  cursor: not-allowed;
+  opacity: 0.65;
+}
+
+.loginError {
+  color: #dc3545;
+  font-size: 0.9rem;
+}
+
+.role {
+  margin: 1rem 0;
+  padding: 0.75rem;
+  background: #e9f2ff;
+  border-radius: 0.375rem;
+  color: #084298;
+  font-weight: 600;
+}

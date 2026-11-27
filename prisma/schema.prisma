@@ -1,0 +1,113 @@
+// This is your Prisma schema file,
+// learn more about it in the docs: https://pris.ly/d/prisma-schema
+
+// Get a free hosted Postgres database in seconds: `npx create-db`
+
+generator client {
+  provider = "prisma-client"
+  output   = "../src/generated/prisma"
+}
+
+datasource db {
+  provider = "postgresql"
+}
+
+model Roles {
+  id_rol   Int        @id @default(autoincrement())
+  nombre   String     @unique @db.VarChar(50)
+
+  personal Personal[]
+
+  @@map("roles")
+}
+
+model Personal {
+  id_personal Int      @id @default(autoincrement())
+  nombres     String   @db.VarChar(100)
+  apellidos   String   @db.VarChar(100)
+  correo      String   @unique @db.VarChar(255)
+  password    String   @db.VarChar(255)
+  id_rol      Int
+  activo      Boolean  @default(true)
+
+  rol Roles @relation(fields: [id_rol], references: [id_rol])
+
+  @@map("personal")
+}
+
+model Contacto {
+  id_contacto Int     @id @default(autoincrement())
+  nombres     String  @db.VarChar(100)
+  apellidos   String  @db.VarChar(100)
+  telefono    String? @db.VarChar(30)
+  correo      String? @db.VarChar(255)
+
+  incidencias Incidencia[]
+
+  @@map("contacto")
+}
+
+model Incidencia {
+  id_incidencia Int       @id @default(autoincrement())
+  codigo        String    @unique @db.VarChar(20)
+  titulo        String    @db.VarChar(200)
+  descripcion   String    @db.Text
+  fecha_creacion DateTime @default(now()) @db.Timestamp(3)
+  fecha_cierre  DateTime? @db.Timestamp(3)
+  id_contacto   Int
+
+  contacto Contacto @relation(fields: [id_contacto], references: [id_contacto])
+  historial Historial[]
+
+  @@index([fecha_creacion])
+  @@map("incidencia")
+}
+
+model Categoria {
+  id_categoria Int    @id @default(autoincrement())
+  nombre       String @unique @db.VarChar(50)
+
+  historial Historial[]
+
+  @@map("categoria")
+}
+
+model Prioridad {
+  id_prioridad Int    @id @default(autoincrement())
+  nombre       String @unique @db.VarChar(30)
+
+  historial Historial[]
+
+  @@map("prioridad")
+}
+
+model Estado {
+  id_estado Int    @id @default(autoincrement())
+  nombre    String @unique @db.VarChar(40)
+
+  historial Historial[]
+
+  @@map("estado")
+}
+
+model Historial {
+  id_historial   Int      @id @default(autoincrement())
+  id_estado      Int
+  id_prioridad   Int
+  id_categoria   Int
+  id_tecnico     Int
+  diagnostico    String?  @db.Text
+  solucion       String?  @db.Text
+  fecha_registro DateTime @default(now()) @db.Timestamp(3)
+  motivo_registro String? @db.Text
+  id_personal    Int
+  id_incidencia  Int
+
+  estado     Estado     @relation(fields: [id_estado], references: [id_estado])
+  prioridad  Prioridad  @relation(fields: [id_prioridad], references: [id_prioridad])
+  categoria  Categoria  @relation(fields: [id_categoria], references: [id_categoria])
+  incidencia Incidencia @relation(fields: [id_incidencia], references: [id_incidencia])
+
+  @@index([fecha_registro])
+  @@map("historial")
+}

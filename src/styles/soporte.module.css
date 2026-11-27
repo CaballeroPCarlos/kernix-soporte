@@ -1,0 +1,646 @@
+.page {
+    min-height: 100vh;
+    background: #f8f9fa;
+    color: #212529;
+}
+
+.loading {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #6c757d;
+}
+
+.header {
+    min-height: 76px;
+    padding: 1rem 5%;
+    background: white;
+    border-bottom: 1px solid #dee2e6;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.brandIcon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 42px;
+    height: 42px;
+    border-radius: 0.5rem;
+    background: #0d6efd;
+    color: white;
+    font-size: 1.5rem;
+    font-weight: 700;
+}
+
+.brand strong,
+.brand small {
+    display: block;
+}
+
+.brand strong {
+    font-size: 1.1rem;
+}
+
+.brand small {
+    margin-top: 0.15rem;
+    color: #6c757d;
+    font-size: 0.8rem;
+}
+
+.userArea {
+    display: flex;
+    align-items: center;
+    gap: 1.25rem;
+}
+
+.userInfo {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 0.2rem;
+}
+
+.userInfo strong {
+    font-size: 0.95rem;
+}
+
+.userInfo span {
+    color: #6c757d;
+    font-size: 0.8rem;
+}
+
+.logoutButton {
+    padding: 0.65rem 0.9rem;
+    background: white;
+    color: #495057;
+    border: 1px solid #ced4da;
+    border-radius: 0.375rem;
+    cursor: pointer;
+    transition: background-color 0.15s;
+}
+
+.logoutButton:hover {
+    background: #f1f3f5;
+}
+
+.main {
+    width: 100%;
+    max-width: 1500px;
+    margin: 0 auto;
+    padding: 2.5rem 5%;
+}
+
+.welcome {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.5rem;
+    margin-bottom: 2rem;
+}
+
+.eyebrow {
+    margin-bottom: 0.5rem;
+    color: #0d6efd;
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+}
+
+.welcome h1 {
+    margin-bottom: 0.6rem;
+    font-size: clamp(1.6rem, 3vw, 2rem);
+}
+
+.welcome p:not(.eyebrow) {
+    color: #6c757d;
+    line-height: 1.6;
+}
+
+.primaryButton {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    flex-shrink: 0;
+    padding: 0.75rem 1rem;
+    border-radius: 0.375rem;
+    background: #0d6efd;
+    color: white;
+    font-weight: 600;
+    transition: background-color 0.15s;
+}
+
+.primaryButton:hover {
+    background: #0b5ed7;
+}
+
+.primaryButton span {
+    font-size: 1.3rem;
+    line-height: 1;
+}
+
+/* Indicadores numéricos */
+
+.stats {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 1rem;
+    margin-bottom: 2rem;
+}
+
+.statCard {
+    min-width: 0;
+    padding: 1.25rem;
+    background: white;
+    border: 1px solid #dee2e6;
+    border-radius: 0.5rem;
+}
+
+.statHeading {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.5rem;
+    color: #6c757d;
+    font-size: 0.9rem;
+}
+
+.statIcon {
+    flex-shrink: 0;
+    font-size: 1.4rem;
+    font-weight: 600;
+    color: #495057;
+}
+
+.blue {
+    color: #0d6efd;
+}
+
+.orange {
+    color: #fd7e14;
+}
+
+.green {
+    color: #198754;
+}
+
+.gray {
+    color: #6c757d;
+}
+
+.statValue {
+    display: block;
+    margin: 1rem 0 0.4rem;
+    font-size: 2rem;
+    font-variant-numeric: tabular-nums;
+}
+
+.statDescription {
+    color: #6c757d;
+    font-size: 0.8rem;
+    line-height: 1.5;
+}
+
+/* Mensajes de error */
+
+.errorMessage {
+    margin-bottom: 1.25rem;
+    padding: 0.9rem 1rem;
+    color: #842029;
+    background: #f8d7da;
+    border: 1px solid #f1aeb5;
+    border-radius: 0.375rem;
+    font-size: 0.9rem;
+}
+
+/* Gráficos del Sprint 3 */
+
+.sectionHeading {
+    margin-bottom: 1rem;
+}
+
+.sectionHeading h2 {
+    font-size: 1.2rem;
+}
+
+.sectionHeading p {
+    margin-top: 0.35rem;
+    color: #6c757d;
+    font-size: 0.9rem;
+    line-height: 1.5;
+}
+
+.chartPanel {
+    min-width: 0;
+    padding: 1.5rem;
+    background: white;
+    border: 1px solid #dee2e6;
+    border-radius: 0.5rem;
+}
+
+.chartPanel h2 {
+    margin-bottom: 1.5rem;
+    font-size: 1rem;
+    font-weight: 600;
+}
+
+.chartList {
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+}
+
+.chartItem {
+    min-width: 0;
+}
+
+.chartLabel {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+    margin-bottom: 0.5rem;
+    font-size: 0.875rem;
+}
+
+.chartLabel span {
+    min-width: 0;
+    overflow-wrap: anywhere;
+    color: #495057;
+}
+
+.chartLabel strong {
+    flex-shrink: 0;
+    color: #212529;
+    font-variant-numeric: tabular-nums;
+}
+
+.chartTrack {
+    width: 100%;
+    height: 9px;
+    overflow: hidden;
+    background: #edf0f5;
+    border-radius: 999px;
+}
+
+.chartBar {
+    height: 100%;
+    background: #4776d0;
+    border-radius: inherit;
+    transition: width 250ms ease;
+}
+
+.chartEmpty {
+    color: #6c757d;
+    font-size: 0.875rem;
+}
+
+/* Paneles principales */
+
+.contentGrid {
+    display: grid;
+    grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+    gap: 1.5rem;
+}
+
+.panel {
+    min-width: 0;
+    background: white;
+    border: 1px solid #dee2e6;
+    border-radius: 0.5rem;
+    overflow: hidden;
+}
+
+.panelHeader {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 1.25rem;
+    border-bottom: 1px solid #dee2e6;
+}
+
+.panelHeader h2 {
+    font-size: 1.05rem;
+}
+
+.panelHeader p {
+    margin-top: 0.35rem;
+    color: #6c757d;
+    font-size: 0.85rem;
+}
+
+.textLink {
+    color: #0d6efd;
+    font-size: 0.9rem;
+    white-space: nowrap;
+}
+
+.textLink:hover {
+    text-decoration: underline;
+}
+
+/* Accesos principales */
+
+.actions {
+    padding: 0.5rem 1.25rem;
+}
+
+.actionCard {
+    display: flex;
+    align-items: center;
+    gap: 0.9rem;
+    padding: 1rem 0;
+    border-bottom: 1px solid #e9ecef;
+}
+
+.actionCard:last-child {
+    border-bottom: none;
+}
+
+.actionCard:hover strong {
+    color: #0d6efd;
+}
+
+.actionIcon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 42px;
+    height: 42px;
+    flex-shrink: 0;
+    border-radius: 0.375rem;
+    background: #e9f2ff;
+    color: #0d6efd;
+    font-size: 1.5rem;
+}
+
+.actionCard>span:nth-child(2) {
+    flex: 1;
+    min-width: 0;
+}
+
+.actionCard strong,
+.actionCard small {
+    display: block;
+}
+
+.actionCard strong {
+    font-size: 0.95rem;
+}
+
+.actionCard small {
+    margin-top: 0.3rem;
+    color: #6c757d;
+    font-size: 0.8rem;
+    line-height: 1.5;
+}
+
+.arrow {
+    color: #adb5bd;
+    font-size: 1.6rem;
+}
+
+/* Incidencias recientes */
+
+.recentList {
+    display: flex;
+    flex-direction: column;
+}
+
+.recentItem {
+    min-width: 0;
+    padding: 1.15rem 1.25rem;
+    border-bottom: 1px solid #e9ecef;
+}
+
+.recentItem:last-child {
+    border-bottom: none;
+}
+
+.recentTop {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-bottom: 0.65rem;
+}
+
+.incidentCode {
+    color: #0d6efd;
+    font-size: 0.85rem;
+    font-weight: 700;
+}
+
+.incidentCode:hover {
+    text-decoration: underline;
+}
+
+.recentTitle {
+    display: block;
+    overflow-wrap: anywhere;
+    font-size: 0.95rem;
+    line-height: 1.5;
+}
+
+.status {
+    display: inline-flex;
+    align-items: center;
+    padding: 0.3rem 0.55rem;
+    border-radius: 999px;
+    font-size: 0.75rem;
+    font-weight: 600;
+}
+
+.statusAssigned {
+    color: #084298;
+    background: #cfe2ff;
+}
+
+.statusProgress {
+    color: #664d03;
+    background: #fff3cd;
+}
+
+.statusResolved {
+    color: #0f5132;
+    background: #d1e7dd;
+}
+
+.statusClosed {
+    color: #41464b;
+    background: #e2e3e5;
+}
+
+.statusDefault {
+    color: #495057;
+    background: #e9ecef;
+}
+
+.recentMeta {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 0.4rem 1rem;
+    margin-top: 0.65rem;
+    color: #6c757d;
+    font-size: 0.8rem;
+}
+
+.recentDetails {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem 0.9rem;
+    margin-top: 0.75rem;
+    color: #495057;
+    font-size: 0.78rem;
+    line-height: 1.5;
+}
+
+.recentDetails span {
+    overflow-wrap: anywhere;
+}
+
+/* Estados vacíos */
+
+.emptyState {
+    min-height: 220px;
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.emptyIcon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 52px;
+    height: 52px;
+    margin-bottom: 1rem;
+    border-radius: 50%;
+    background: #f1f3f5;
+    color: #6c757d;
+    font-size: 1.7rem;
+}
+
+.emptyState strong {
+    font-size: 1rem;
+}
+
+.emptyState p {
+    max-width: 320px;
+    margin: 0.6rem 0 1rem;
+    color: #6c757d;
+    font-size: 0.85rem;
+    line-height: 1.6;
+}
+
+.emptyState a {
+    color: #0d6efd;
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+.emptyState a:hover {
+    text-decoration: underline;
+}
+
+/* Pie de página */
+
+.footer {
+    padding-top: 2rem;
+    color: #6c757d;
+    font-size: 0.8rem;
+    text-align: center;
+}
+
+/* Diseño adaptable */
+
+@media (max-width: 1200px) {
+    .stats {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 1000px) {
+    .stats {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .contentGrid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 600px) {
+    .header {
+        align-items: flex-start;
+        flex-direction: column;
+        padding: 1rem 5%;
+    }
+
+    .userArea {
+        width: 100%;
+        justify-content: space-between;
+        gap: 0.75rem;
+    }
+
+    .userInfo {
+        align-items: flex-start;
+    }
+
+    .main {
+        padding-top: 1.5rem;
+    }
+
+    .welcome {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .primaryButton {
+        width: 100%;
+    }
+
+    .stats {
+        gap: 0.75rem;
+    }
+
+    .statCard {
+        padding: 1rem;
+    }
+
+    .statHeading {
+        font-size: 0.8rem;
+    }
+
+    .statValue {
+        font-size: 1.7rem;
+    }
+
+    .panelHeader {
+        align-items: flex-start;
+    }
+
+    .recentItem {
+        padding: 1rem;
+    }
+
+    .emptyState {
+        padding: 1.5rem 1rem;
+    }
+}

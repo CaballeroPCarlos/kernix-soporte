@@ -1,36 +1,65 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
-## Getting Started
+Abrir PowerShell:
 
-First, run the development server:
+```bash
+Shift + Click Derecho en una carpeta
+```
+
+Crear proyecto:
+
+```bash
+npx create-next-app@latest kernix-soporte
+```
+
+Ingresar en la carpeta creada:
+```bash
+cd kernix-soporte
+```
+
+Ejecutar:
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Página:
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```bash
+http://localhost:3000
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Detener Ejecución:
 
-## Learn More
+```bash
+Ctrl + C
+```
 
-To learn more about Next.js, take a look at the following resources:
+Instalar Prisma:
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+```bash
+npm install prisma @prisma/client
+npm install @prisma/adapter-pg pg
+npx prisma init
+```
+Versión de prisma, prisma client y prisma adapter instalada en este proyecto: `7.10.1`
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+`npx prisma init` inicia prisma y genera las siguientes carpetas:
+- `prisma/schema.prisma`
+- `prisma7.config.ts`
+- `.env`
 
-## Deploy on Vercel
+> Aclaración: Se esta trabajando con la base de datos relacional: PostgreSQL alojada en Neon.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+Una vez modelada la base de datos en `schema.prisma`, generamos el cliente:
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+```bash
+npx prisma generate
+```
+
+Y creamos las tablas en Neon:
+
+```bash
+npx prisma migrate dev --name init
+```
+
+> Ambos se repiten para actualizar el cliente y las tablas en Neon.
