@@ -63,3 +63,12 @@ npx prisma migrate dev --name init
 ```
 
 > Ambos se repiten para actualizar el cliente y las tablas en Neon.
+
+Para desplegar el proyecto es necesario modificar el archivo `package.json` y agregar:
+```
+"scripts": {
+    "build": "prisma generate && next build",
+    "prisma:generate": "prisma generate",
+    "prisma:migrate": "prisma migrate dev"
+  },
+```
